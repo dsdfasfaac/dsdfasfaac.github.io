@@ -12,6 +12,7 @@ redirect_from:
   - /publication/zeva/
   - /publication/zeva-ego/
   - /publication/zetta/
+  - /publication/zetta-rsr/
 ---
 
 I am a master's student in Electronic and Information Engineering at the **University of Science and Technology of China (USTC)**. I work on robot learning and embodied intelligence, with an emphasis on making manipulation policies adapt to physical interaction and work reliably on real robots.
@@ -19,6 +20,16 @@ I am a master's student in Electronic and Information Engineering at the **Unive
 My work covers the full experimental pipeline: robot and camera calibration, data collection, simulation, model training, inference, control interfaces, and real-robot evaluation. At the **Institute for AI Industry Research (AIR), Tsinghua University**, I worked with robot arms and a dexterous hand on the Zeva, Zeva-Ego, and Zetta projects.
 
 ## Publications
+
+<article class="publication">
+  <div class="publication__text">
+    <div class="publication__heading"><span>2026</span><h3><a href="https://air-embodied-brain.github.io/zetta-rsr/">Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real–Sim–Real Data Collection</a></h3></div>
+    <p class="publication__authors">Yikai Zheng*, <strong>Fu Chen*</strong>, Xin Ding*, Kejun Gao, Xuanyi Xie, Xiangyu Li, Bingjia Huang, Kun Li, Hao Wu, Yunxin Liu, Ting Cao · <em>Co-first author</em></p>
+    <p>Zetta-RSR probes a policy’s capability limits in simulation and uses skill interfaces to guide handoff and recovery on an ARX Lift robot. Verified simulation and real-robot trajectories feed the next round of VLA post-training. Across five tasks, three rounds raised π₀.₅’s out-of-distribution success rate from <strong>15.2% to 66.8%</strong> and reduced the agent takeover rate from <strong>54.1% to 21.5%</strong>.</p>
+    <p class="publication__links"><a href="https://air-embodied-brain.github.io/zetta-rsr/">Project page →</a></p>
+  </div>
+  <a class="publication__image" href="https://air-embodied-brain.github.io/zetta-rsr/" aria-label="View the Zetta-RSR project page"><img src="/images/publications/zetta-rsr.png" alt="Zetta-RSR framework: simulation exploration, Agent–VLA handoff and recovery, and post-training on verified trajectories" width="992" height="593" loading="lazy" decoding="async"></a>
+</article>
 
 <article class="publication">
   <div class="publication__text">
