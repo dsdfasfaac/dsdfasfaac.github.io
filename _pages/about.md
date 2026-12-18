@@ -66,7 +66,7 @@ My work covers the full experimental pipeline: robot and camera calibration, dat
 ## Experience
 
 <div class="entry entry--with-logo">
-  <div class="entry__heading"><h3>Research Intern · AIR, Tsinghua University</h3><span>Jun–Sep 2026</span></div>
+  <div class="entry__heading"><h3>Research Intern · AIR, Tsinghua University</h3><span>Jun–Dec 2026</span></div>
   <div class="entry__logo"><img src="{{ '/images/organizations/air.png' | relative_url }}" alt="AIR, Tsinghua University logo" loading="lazy"></div>
   <p>Worked on VLA and world-action models for robot manipulation across data collection, training, inference, and real-robot evaluation. Integrated robot arms and a dexterous hand, including calibration and control interfaces. Built a Real2Sim2Real workflow for simulation rollouts, policy training, and transfer back to physical robots.</p>
 </div>
